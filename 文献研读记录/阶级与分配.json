@@ -1,0 +1,32 @@
+[
+  {
+    "id": "K01",
+    "author": "毛泽东",
+    "title": "中国社会各阶级的分析",
+    "section": "1925 年，自耕农、半自耕农及小生产者的处境",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19251201.htm",
+    "depth": "选读",
+    "note": "从是否有剩余、需不需要租地、借债或出卖一部分劳动力区分看似相近的群体，并据此讨论当时的政治关系。",
+    "limit": "原文针对当时的中国革命。历史分类、群体数量及政治态度不能照搬到今天。"
+  },
+  {
+    "id": "K02",
+    "author": "毛泽东",
+    "title": "关于正确处理人民内部矛盾的问题",
+    "section": "1957 年，第一部分关于分清不同性质的矛盾与处理方式",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19570227.htm",
+    "depth": "选读",
+    "note": "强调社会制度建立以后仍有矛盾，并区分解决思想分歧与维持社会秩序的方式。",
+    "limit": "历史论述不能直接决定当代劳动争议的性质，意见分歧和已有法律责任分别处理。"
+  },
+  {
+    "id": "K03",
+    "author": "马克思",
+    "title": "雇佣劳动与资本",
+    "section": "1849 年刊载，名义、实际与相对工资，参照 1891 年版注释",
+    "url": "https://www.marxists.org/chinese/marx/mia-chinese-marx-1847-1849.htm",
+    "depth": "选读",
+    "note": "劳动者得到的货币、能买到的生活资料、在新增价值分配中的相对地位可以沿不同方向变化。",
+    "limit": "相对份额要说明分子、分母及比较期间。工资和销售收入的比率不能直接当作劳动份额。"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "H01",
+    "author": "李大钊",
+    "title": "马克思的经济学说",
+    "section": "1922 年讲演，关于工时和机器生产的一段",
+    "url": "https://www.marxists.org/chinese/lidazhao/marxist.org-chinese-lee-19220221.htm",
+    "note": "文章把工时、疲劳和机器连续运行放到同一个例子里，说明缩短单班和延长设备运转可能同时发生。",
+    "limit": "讲演中的举例无法独立证明当今某种班制的效率。",
+    "depth": "选读"
+  },
+  {
+    "id": "H02",
+    "author": "向警予",
+    "title": "一个紧急的提议",
+    "section": "1923 年 9 月 26 日，丝厂女工的工时和休息诉求",
+    "url": "https://www.marxists.org/chinese/xiangjingyu/mia-chinese-xjy-19230926.htm",
+    "note": "文中叙述了减时、增资、每月两天休息等诉求及执行落差，要求其他团体了解一线处境。",
+    "limit": "作者是一位参与论争的行动者。这是她对事件的记录，尚需厂方、报刊及其他档案互证。",
+    "depth": "选读"
+  },
+  {
+    "id": "H03",
+    "author": "亚历山德拉·柯伦泰",
+    "title": "共产主义与家庭",
+    "section": "1920 年，家庭劳动与公共服务",
+    "url": "https://www.marxists.org/chinese/kollontai/mia-chinese-kollontai-192010.htm",
+    "note": "她把家庭纺织等活动的外移与公共餐饮、洗衣联系起来，尝试设想女性从重复家务中解放的条件。",
+    "limit": "书中对家务价值的判断、家务消失的预测均值得质疑。照护的关系性和从业者待遇仍需讨论。",
+    "depth": "选读"
+  },
+  {
+    "id": "H04",
+    "author": "罗莎·卢森堡",
+    "title": "社会改良还是革命？",
+    "section": "引言，日常斗争和最终目的",
+    "url": "https://www.marxists.org/chinese/rosa-luxemburg/1898/01.htm",
+    "note": "她既承认日常改良的重要性，也反驳将运动自身等同于目的的思路。关键分歧在于改良指向哪些关系的改变。",
+    "limit": "这里的革命有关于政权和雇佣制度的具体历史含义，不能缩减为一般的个人成长。",
+    "depth": "选读"
+  },
+  {
+    "id": "H05",
+    "author": "爱德华·伯恩施坦",
+    "title": "伯恩施坦言论",
+    "section": "三联书店编译本，检索“不断地前进”附近的自述",
+    "url": "https://www.marxists.org/chinese/pdf/the_second_international/7.pdf#page=47",
+    "note": "针对骤变能否带来持久成功的疑问，他强调普选、劳动者经济组织及持续的政治活动本身具有价值。",
+    "limit": "这是编选材料中的一段自述，不能代表全部著作。书中把它与卢森堡的批评对读。",
+    "depth": "选读"
+  },
+  {
+    "id": "H06",
+    "author": "毛泽东",
+    "title": "论十大关系",
+    "section": "1956 年，第一、第四部分",
+    "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19560425.htm",
+    "note": "重工业发展要考虑农业和轻工业的供给与积累作用。国家、生产单位和个人的利益之间也有比例问题。",
+    "limit": "当时的工业化条件同今天有别，不能把这些段落当成比例公式。",
+    "depth": "选读"
+  },
+  {
+    "id": "H07",
+    "author": "马克思",
+    "title": "资本论·第一卷",
+    "section": "第一章第一、四节，商品与商品拜物教",
+    "url": "https://www.marxists.org/chinese/marx/capital/01.htm",
+    "note": "价值量的分析要经过社会必要劳动时间，孤立生产者耗费的实际钟点无法直接决定商品价值。物的交换比例还能遮蔽生产者之间的关系。",
+    "limit": "这里的价值有特定理论含义。市场价格、人的尊严和活动的社会意义各有尺度。",
+    "depth": "选读"
+  },
+  {
+    "id": "H08",
+    "author": "马克思",
+    "title": "资本论·第一卷",
+    "section": "第四章，特别是第三节劳动力的买和卖",
+    "url": "https://www.marxists.org/chinese/marx/capital/04.htm",
+    "note": "劳动能力有自己的再生产条件。劳动力的价值与在生产中运用它所得到的新价值有区别。",
+    "limit": "这一理论分析使用特定假定，不能用一家企业的销售额倒算个别工人的剩余价值。",
+    "depth": "选读"
+  },
+  {
+    "id": "H09",
+    "author": "马克思",
+    "title": "资本论·第一卷",
+    "section": "第十章，相对剩余价值",
+    "url": "https://www.marxists.org/chinese/marx/capital/10.htm",
+    "note": "工作日给定时，生活资料及有关生产资料生产率的变化可以影响劳动力价值，进而改变必要劳动与剩余劳动的划分。",
+    "limit": "单家企业率先提效与整个社会劳动力价值下降是两个层次。",
+    "depth": "选读"
+  },
+  {
+    "id": "H10",
+    "author": "恩格斯",
+    "title": "论住宅问题",
+    "section": "《马克思恩格斯文集》第三卷，分期赎买与彼得的迁移",
+    "url": "https://www.marxists.org/chinese/marx-engels2/03/11.htm",
+    "note": "作者让一名工人因行业变迁不断搬家，借此检验把住房租金都变成赎买款的方案。",
+    "limit": "此文讨论欧洲特定条件。今天的购房、租赁和住房保障须结合当地制度与家庭需要。",
+    "depth": "选读"
+  },
+  {
+    "id": "H11",
+    "author": "马克思",
+    "title": "工人调查表",
+    "section": "1880 年，计件、发薪、包工与职工组织",
+    "url": "https://www.marxists.org/chinese/marx-engels/19/022.htm",
+    "note": "逐项追问计量办法、质量扣减、发薪间隔、中间人及分红的附带义务，使形式上的报酬变得可以调查。",
+    "limit": "一些问句预设了答案。现代调查要允许对方说没有发生，且避免收集不必要的身份信息。",
+    "depth": "选读"
+  },
+  {
+    "id": "H12",
+    "author": "列宁",
+    "title": "论粮食税（新政策的意义及其条件）",
+    "section": "1921 年，粮食政策的转变",
+    "url": "https://www.marxists.org/chinese/lenin-cworks/41/018.htm",
+    "note": "文章联系战后物资不足、小农生产与城乡交换，讨论税后余粮交易及其监管。",
+    "limit": "这是特定时点的政策辩护，不足以证明实施成效，尤不能据此把各国改革等同。",
+    "depth": "选读"
+  },
+  {
+    "id": "H13",
+    "author": "马克思",
+    "title": "资本论·第三卷",
+    "section": "第二十七章，信用在资本主义生产中的作用",
+    "url": "https://www.marxists.org/chinese/marx-engels/25/028.htm",
+    "note": "股份公司使出资、所有与经营管理可以分离。信用扩大生产规模，也能放大投机和风险。",
+    "limit": "对企业实际控制人的判断仍要查股权、任免权、债务契约与日常决策。",
+    "depth": "选读"
+  },
+  {
+    "id": "H14",
+    "author": "列宁",
+    "title": "论合作社",
+    "section": "1923 年，参与和文化条件",
+    "url": "https://www.marxists.org/chinese/lenin-cworks/43/100.htm",
+    "note": "合作需要普通成员理解业务并能实际参加。作者联系新经济政策、信贷和文化条件说明组织形式的限制。",
+    "limit": "文中预设当时俄国的政权和所有制条件，无法为所有挂名合作的组织担保。",
+    "depth": "选读"
+  },
+  {
+    "id": "H15",
+    "author": "马克思",
+    "title": "资本论·第一卷",
+    "section": "第五章第一节，劳动过程",
+    "url": "https://www.marxists.org/chinese/marx/capital/05.htm",
+    "note": "劳动被放在人与自然进行物质变换的过程中考察，生产者会预想结果并选择工具，自身能力也随实践改变。",
+    "limit": "从这里可提出资源和劳动的关系，排放数据和环境政策则须另行调查。",
+    "depth": "选读"
+  }
+]
